@@ -13,3 +13,8 @@ dist/
 # 暫緩與舊檔案
 DOSMTH/
 old/
+
+# 說明文件只留在本機（README 除外；src/content 的經歷 .md 是網站內容，要上傳）
+*.md
+!README.md
+!src/content/**/*.md
